@@ -1,7 +1,7 @@
 {
-    "version":  "1.4",
+    "version":  "1.5",
     "invite":  "https://discord.gg/MGkfwJkPg",
-    "message":  "Item filters for the spawner, plus bug fixes.",
-    "download":  "https://github.com/ThisGameIsDead/swift/releases/download/v1.4/Swift.exe",
-    "sha256":  "42db68656e3c697ebdc8b656d476b77cc35f3319148e5f17f8d41dbf77015e01"
+    "message":  "",
+    "download":  "https://github.com/ThisGameIsDead/swift/releases/download/v1.5/Swift.exe",
+    "sha256":  "b684a47814e83671efdde3efb81ed5ba6b3ee47f7c436d11290e84c0c5bb547a"
 }
