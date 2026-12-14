@@ -1,7 +1,7 @@
 {
-    "version":  "1.8",
+    "version":  "1.7",
     "invite":  "https://discord.gg/MGkfwJkPg",
     "message":  "",
-    "download":  "https://github.com/ThisGameIsDead/swift/releases/download/v1.8/Swift.exe",
-    "sha256":  "1477838a046724c55d72ce1623e5e4f6f9ab9614fd368b85e9bf2d4f310584cc"
+    "download":  "https://github.com/ThisGameIsDead/swift/releases/download/v1.7/Swift.exe",
+    "sha256":  "04737fd3b1657b05260a17da56853cbcfe40b1938bfafed2f1347cc69491889f"
 }
